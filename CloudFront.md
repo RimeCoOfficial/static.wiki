@@ -57,11 +57,11 @@ Name | Type | Value
 rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
 
 # Endpoint
-- [ ] http://s3.amazonaws.com/static.rime/favicon.png
-- [ ] https://s3.amazonaws.com/static.rime/favicon.png
+- [x] http://s3.amazonaws.com/static.rime/favicon.png
+- [x] https://s3.amazonaws.com/static.rime/favicon.png
 
-- [ ] http://d1xk7omnmhphih.cloudfront.net/favicon.png
-- [ ] https://d1xk7omnmhphih.cloudfront.net/favicon.png
+- [x] ~~http://d1xk7omnmhphih.cloudfront.net/favicon.png~~
+- [x] https://d1xk7omnmhphih.cloudfront.net/favicon.png
 
 - [ ] http://static.rime.co/favicon.png
 - [ ] https://static.rime.co/favicon.png
