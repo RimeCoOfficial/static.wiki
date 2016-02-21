@@ -5,7 +5,7 @@
 
 ## Origin Settings
 
-**Origin Domain Name** | `static.rime.s3.amazonaws.com` [#]([[S3]])
+**Origin Domain Name** | `static.rime.s3.amazonaws.com` [[S3]]
 :--- | :---
 **Origin Path** | `default`
 **Origin ID** | `default`
