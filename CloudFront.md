@@ -57,27 +57,11 @@ Name | Type | Value
 rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
 
 # Endpoint
-```
-[✔︎] http://rime.s3.amazonaws.com/user-place/default.jpeg
-[✔︎] https://rime.s3.amazonaws.com/user-place/default.jpeg
+- [ ] http://s3.amazonaws.com/static.rime/favicon.png
+- [ ] https://s3.amazonaws.com/static.rime/favicon.png
 
-[✔︎] http://s3.amazonaws.com/rime/user-place/default.jpeg
-[✔︎] https://s3.amazonaws.com/rime/user-place/default.jpeg
+- [ ] http://d1xk7omnmhphih.cloudfront.net/favicon.png
+- [ ] https://d1xk7omnmhphih.cloudfront.net/favicon.png
 
-[𐄂] http://dk2gmarlqzx31.cloudfront.net/user-place/default.jpeg
-[✔︎] https://dk2gmarlqzx31.cloudfront.net/user-place/default.jpeg
-
-[𐄂] http://static.rime.co/user-place/default.jpeg
-[✔︎] https://static.rime.co/user-place/default.jpeg
-```
-
-```
-[ ] http://s3.amazonaws.com/static.rime/favicon.png
-[ ] https://s3.amazonaws.com/static.rime/favicon.png
-
-[ ] http://dk2gmarlqzx31.cloudfront.net/favicon.png
-[ ] https://dk2gmarlqzx31.cloudfront.net/favicon.png
-
-[ ] http://static.rime.co/favicon.png
-[ ] https://static.rime.co/favicon.png
-```
+- [ ] http://static.rime.co/favicon.png
+- [ ] https://static.rime.co/favicon.png
