@@ -7,43 +7,43 @@
 
 **Origin Domain Name** | `static.rime.s3.amazonaws.com` [[S3]]
 :--- | :---
-**Origin Path** | `default`
-**Origin ID** | `default`
-**Origin Custom Headers** | `default`
+**Origin Path** | `Default`
+**Origin ID** | `Default`
+**Origin Custom Headers** | `Default`
 
 ## Default Cache Behavior Settings
 
 **Path Pattern** | Default (*)
 :--- | :---
 **Viewer Protocol Policy** | HTTPS Only
-**Allowed HTTP Methods** | Allowed HTTP Methods `default`
-**Cached HTTP Methods** | GET, HEAD (Cached by default) `default`
-**Forward Headers** | None (Improves Caching) `default`
-**Object Caching** | Customize
-**Minimum TTL** | 31536000
-**Maximum TTL** | 31536000 `default`
-**Default TTL** | 31536000
-**Forward Cookies** | None (Improves Caching) `default`
-**Forward Query Strings** | No (Improves Caching) `default`
+**Allowed HTTP Methods** | Allowed HTTP Methods `Default`
+**Cached HTTP Methods** | GET, HEAD (Cached by default) `Default`
+**Forward Headers** | None (Improves Caching) `Default`
+**Object Caching** | Use Origin Cache Headers `Default`
+**Minimum TTL** | 0 `Default`
+**Maximum TTL** | 31536000 `Default`
+**Default TTL** | 86400 `Default`
+**Forward Cookies** | None (Improves Caching) `Default`
+**Forward Query Strings** | No (Improves Caching) `Default`
 **Smooth Streaming** | Yes
-**Restrict Viewer Access** | No `default`
+**Restrict Viewer Access** | No `Default`
 **Compress Objects Automatically** | Yes
 
 ## Distribution Settings
 
-**Price Class** | Use All Edge Locations (Best Performance) `default`
+**Price Class** | Use All Edge Locations (Best Performance) `Default`
 :--- | :---
-**AWS WAF Web ACL** | None `default`
+**AWS WAF Web ACL** | None `Default`
 **Alternate Domain Names** | `static.rime.co`
 **SSL Certificate** | Custom SSL Certificate (example.com): `rime.co`
-**Custom SSL Client Support** | Only Clients that Support Server Name Indication (SNI) `default`
-**Default Root Object** | `default`
-**Logging** | Off `default`
-**Bucket for Logs** | `default`
-**Log Prefix** | `default`
-**Cookie Logging** | Off `default`
-**Comment** | `default`
-**Distribution State** | Enabled `default`
+**Custom SSL Client Support** | Only Clients that Support Server Name Indication (SNI) `Default`
+**Default Root Object** | `Default`
+**Logging** | Off `Default`
+**Bucket for Logs** | `Default`
+**Log Prefix** | `Default`
+**Cookie Logging** | Off `Default`
+**Comment** | `Default`
+**Distribution State** | Enabled `Default`
 
 # Route 53
 Name: | rime.co.  
