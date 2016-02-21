@@ -63,5 +63,5 @@ rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
 - [x] ~~http://d1xk7omnmhphih.cloudfront.net/favicon.png~~
 - [x] https://d1xk7omnmhphih.cloudfront.net/favicon.png
 
-- [ ] http://static.rime.co/favicon.png
-- [ ] https://static.rime.co/favicon.png
+- [x] ~~http://static.rime.co/favicon.png~~
+- [x] https://static.rime.co/favicon.png
