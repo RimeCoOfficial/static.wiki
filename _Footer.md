@@ -1,1 +1,1 @@
-![](https://rimeofficial.github.io/static/favicon.png)
+![](http://rimeofficial.github.io/favicon.png)
