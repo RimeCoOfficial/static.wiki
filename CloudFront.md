@@ -18,9 +18,9 @@
 **Viewer Protocol Policy** | HTTPS Only
 **Allowed HTTP Methods** | Allowed HTTP Methods `Default`
 **Cached HTTP Methods** | GET, HEAD (Cached by default) `Default`
-**Forward Headers** | None (Improves Caching) `Default`
-**Object Caching** | Use Origin Cache Headers `Default`
-**Minimum TTL** | 0 `Default`
+**Forward Headers** | Whitelist `Access-Control-Request-Headers`, `Access-Control-Response-Headers`
+**Object Caching** | Customize
+**Minimum TTL** | 600
 **Maximum TTL** | 31536000 `Default`
 **Default TTL** | 86400 `Default`
 **Forward Cookies** | None (Improves Caching) `Default`
