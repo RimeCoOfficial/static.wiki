@@ -18,7 +18,7 @@
 **Viewer Protocol Policy** | HTTPS Only
 **Allowed HTTP Methods** | Allowed HTTP Methods `Default`
 **Cached HTTP Methods** | GET, HEAD (Cached by default) `Default`
-**Forward Headers** | Whitelist<br> <pre>Access-Control-Request-Headers,<br>Origin</pre><br> **[No 'Access-Control-Allow-Origin' #5](https://github.com/RimeOfficial/static/issues/5#issuecomment-187540794)**
+**Forward Headers** | Whitelist<br> <pre>Access-Control-Request-Headers,<br>Origin</pre><br>
 **Object Caching** | Customize
 **Minimum TTL** | 600
 **Maximum TTL** | 31536000 `Default`
@@ -28,6 +28,9 @@
 **Smooth Streaming** | Yes
 **Restrict Viewer Access** | No `Default`
 **Compress Objects Automatically** | Yes
+
+**[No 'Access-Control-Allow-Origin' #5](https://github.com/RimeOfficial/static/issues/5#issuecomment-187540794)**
+![](https://cloud.githubusercontent.com/assets/5635088/13243098/a7b2241c-da21-11e5-8ae6-deb06e66be88.png)
 
 ## Distribution Settings
 
