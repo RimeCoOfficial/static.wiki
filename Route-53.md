@@ -2,7 +2,7 @@ Name: | rime.co.
 :--- | :---
 Type: | A  - IPv4 address
 Alias: |Yes
-Alias Target: | -- *CloudFront Distributions* -- static.rime.co (XXXXXXXXXX.cloudfront.net)
+Alias Target: | -- *CloudFront Distributions* -- static.rime.co (XXXXXXXXXX.cloudfront.net) [#|CloudFront]
 
 Name | Type | Value
 ---- | ---- | -----
