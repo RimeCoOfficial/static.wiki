@@ -45,17 +45,6 @@
 **Comment** | `Default`
 **Distribution State** | Enabled `Default`
 
-# Route 53
-Name: | rime.co.  
-:--- | :---
-Type: | A  - IPv4 address
-Alias: |Yes
-Alias Target: | -- *CloudFront Distributions* -- static.rime.co (XXXXXXXXXX.cloudfront.net)
-
-Name | Type | Value
----- | ---- | -----
-rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
-
 # Endpoints
 - [x] ~~http://d1xk7omnmhphih.cloudfront.net/favicon.png~~
 - [x] https://d1xk7omnmhphih.cloudfront.net/favicon.png
