@@ -1,12 +1,12 @@
-Name: | postmaster.rime.co.  
+Name: | rime.co.  
 :--- | :---
 Type: | A  - IPv4 address
 Alias: |Yes
-Alias Target: | -- *Elastic Load Balancers* -- PHP-LB
+Alias Target: | -- *CloudFront Distributions* -- static.rime.co (XXXXXXXXXX.cloudfront.net)
 
 Name | Type | Value
 ---- | ---- | -----
-static.rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
+rime.co | A | ALIAS XXXXXXXXXX.cloudfront.net.
 
 ## Endpoints
 - [x] ~~http://static.rime.co/favicon.png~~
