@@ -18,7 +18,7 @@
 **Viewer Protocol Policy** | HTTPS Only
 **Allowed HTTP Methods** | Allowed HTTP Methods `Default`
 **Cached HTTP Methods** | GET, HEAD (Cached by default) `Default`
-**Forward Headers** | Whitelist<br> <pre>Access-Control-Request-Headers,<br>Origin</pre><br> **[static/issues/5#187540794](https://github.com/RimeOfficial/static/issues/5#issuecomment-187540794)**
+**Forward Headers** | Whitelist<br> <pre>Access-Control-Request-Headers,<br>Origin</pre><br> **[No 'Access-Control-Allow-Origin' #5](https://github.com/RimeOfficial/static/issues/5#issuecomment-187540794)**
 **Object Caching** | Customize
 **Minimum TTL** | 600
 **Maximum TTL** | 31536000 `Default`
