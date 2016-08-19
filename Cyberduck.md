@@ -1,5 +1,5 @@
 ```sh
-defaults write ch.sudo.cyberduck s3.metadata.default "Cache-Control=public,max-age=31536000 Creator=Cyberduck Uploader=www@suvozit.com"
+defaults write ch.sudo.cyberduck s3.metadata.default "Cache-Control=public,max-age=31536000 Creator=Cyberduck Uploader=suvozit@rime.co"
 ```
 
 - https://trac.cyberduck.io/wiki/help/en/howto/s3
